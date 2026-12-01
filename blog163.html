@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumantu&#x27;s Two-Winged Atharva Shield</title>
+    <style>
+        :root {
+            --bg-color: #FDF9F1;
+            --text-color: #3E2723;
+            --indian-yellow: #E4A025;
+            --indian-orange: #E65100;
+            --accent-light: #FFECB3;
+            --ref-bg: #FFF3E0;
+        }
+
+        body {
+            font-family: 'Georgia', 'Nirmala UI', 'Mangal', serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+            background-image: linear-gradient(var(--bg-color) 80%, var(--accent-light) 100%);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: #FFFFFF;
+            padding: 50px 60px;
+            box-shadow: 0 10px 30px rgba(62, 39, 35, 0.1);
+            border-top: 8px solid var(--indian-orange);
+            border-bottom: 8px solid var(--indian-yellow);
+            border-radius: 4px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px dashed var(--indian-yellow);
+        }
+
+        h1 {
+            color: var(--indian-orange);
+            font-size: 2.5em;
+            line-height: 1.2;
+            margin-bottom: 15px;
+            font-family: 'Palatino Linotype', 'Book Antiqua', 'Nirmala UI', 'Mangal', Palatino, serif;
+        }
+
+        h2 {
+            color: var(--indian-yellow);
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-left: 5px solid var(--indian-orange);
+            padding-left: 15px;
+        }
+
+        h3, h4 {
+            color: var(--indian-orange);
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-family: 'Palatino Linotype', 'Book Antiqua', 'Nirmala UI', 'Mangal', Palatino, serif;
+        }
+
+        .intro-text::first-letter {
+            float: left;
+            font-size: 3.5em;
+            line-height: 0.8;
+            padding-right: 8px;
+            padding-top: 4px;
+            color: var(--indian-orange);
+            font-weight: bold;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        ul, ol {
+            margin: 0 0 24px 0;
+            padding-left: 0;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ol {
+            list-style-position: outside;
+            padding-left: 2.2em;
+        }
+
+        ul li, ol li {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        ol li {
+            padding-left: 0.35em;
+        }
+
+        ul li::before {
+            content: '\2022';
+            position: absolute;
+            left: 0;
+            top: 0.05em;
+            color: var(--indian-orange);
+            font-size: 1.2em;
+            line-height: 1;
+        }
+
+        ol li::marker {
+            color: var(--indian-orange);
+            font-weight: bold;
+        }
+
+        strong {
+            color: var(--indian-orange);
+        }
+
+        .image-placeholder-container {
+            margin: 30px 0;
+            text-align: center;
+            font-style: italic;
+            color: #795548;
+            background-color: var(--accent-light);
+            padding: 20px;
+            border-radius: 4px;
+            border: 1px solid var(--indian-yellow);
+        }
+
+        img {
+            width: 100%;
+            display: block;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.98em;
+            background-color: #FFFDF8;
+        }
+
+        th, td {
+            border: 1px solid #F0D49B;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: var(--ref-bg);
+            color: var(--indian-orange);
+        }
+
+        blockquote {
+            margin: 30px 0;
+            padding: 20px 25px;
+            background-color: var(--accent-light);
+            border-left: 5px solid var(--indian-orange);
+            font-style: italic;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px dashed var(--indian-yellow);
+            margin: 32px 0;
+        }
+
+        .references {
+            margin-top: 50px;
+            padding: 30px;
+            background-color: var(--ref-bg);
+            border-radius: 8px;
+            font-size: 0.9em;
+        }
+
+        .references h2, .references h3 {
+            color: var(--text-color);
+            margin-top: 0;
+            border-bottom: 1px solid var(--indian-yellow);
+            padding-bottom: 10px;
+            border-left: 0;
+            padding-left: 0;
+        }
+
+        .references p, .references li {
+            margin-bottom: 12px;
+            word-wrap: break-word;
+        }
+
+        .references a {
+            color: var(--indian-orange);
+            text-decoration: none;
+        }
+
+        .references a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 20px;
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            table {
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Sumantu&#x27;s Two-Winged Atharva Shield</h1>
+        </header>
+
+        <article>
+<p class="intro-text">Almost everyone who is told "your Saturn is weak" or "your Rahu is creating obstacles" is handed the same short list: a gemstone, a mantra count, a donation, a fast on a particular day. These are real remedies and they work within their limits. But there is a second, older layer of remedial practice in India — the layer that never made it into the popular handbooks — and it belongs to the fourth Veda. Not the Rig, not the Yajur, not the Sama. The Atharvaveda.</p>
+<div class="image-placeholder-container">
+    <img src="blog163_Image.png" alt="Sage Sumantu holding a two-winged nine-chambered Atharva shield of fire and gold">
+</div>
+<p>The Atharvaveda is the only one of the four Vedas whose <em>entire subject</em> is the removal of affliction: fever, fracture, possession, enemies, bad dreams, a house that will not hold luck. It is the Veda you go to when something is already wrong. And the man Veda Vyasa put in charge of it — the compiler who arranged it, sealed it into a school, and handed it on — was a rishi named <strong>Sumantu</strong>, whose name survives today mostly in a single line of a list.</p>
+<p>This is his story, and the two-winged shield he built out of nine chambers.</p>
+<h2>Why a shield and not a strength</h2>
+<p>Jyotish gives you two kinds of work. The first is <em>balavidhi</em> — strengthening a graha you want more of: a ruby for the Sun, a yellow sapphire for Jupiter, more light, more force, more presence.</p>
+<p>The second is <em>shantividhi</em> — pacifying, or literally <em>shielding against</em>, a graha that is already hurting you. These are not the same operation and they do not use the same material. A gemstone amplifies. An amulet covers. If your problem is that a planet is already too loud in your chart, adding amplification is not devotion — it is turning up the volume on the thing that is hurting your ears.</p>
+<p>The Atharva tradition is almost entirely a tradition of covering. Its characteristic objects are not gems and not statues. They are <strong>water, herbs, thread, mustard seed, and a knotted packet of grain worn on the arm</strong>. Its characteristic verb is not <em>invite</em> but <em>bind</em> and <em>release</em>.</p>
+<p>That is the first thing Sumantu's lineage teaches, and it is the reason the remedies in this article look nothing like the ones on the internet.</p>
+<h2>The Veda that was argued into the canon</h2>
+<p>The Atharvaveda entered the canon late and against resistance. The older texts — the Taittiriya Brahmana, the Aitareya Brahmana — speak only of three Vedas. Early Buddhist texts likewise recognise only three. The acceptance of the Atharvan hymns as a fourth Veda is generally placed in the second half of the first millennium BCE, centuries after the other three were settled.</p>
+<p>The reason for the resistance is written into the text's own oldest name. The Atharvaveda calls itself, in its own verse 10.7.20, the <strong>Atharvāṅgirasaḥ</strong> — a compound of two words, <em>Atharvan</em> and <em>Angiras</em>, the names of two families of Vedic priests. And the two names do not mean the same thing. As Maurice Bloomfield observed, <strong>Atharvan</strong> carries the sense of the auspicious, the blessing, the thing done <em>for</em> a person; <strong>Angiras</strong> carries the sense of the fierce, the hostile, the sorcery done <em>against</em> a condition or an enemy.</p>
+<p>One text, two wings. That is the whole architecture, and it is the reason this Veda made the orthodox nervous. A Veda that contains both blessing and coercion is a Veda that admits the world is not cured by sweetness alone.</p>
+<p>Modern scholarship confirms the split in the text's own structure. Books 1 to 7 are dominated by healing and protective material; books 8 to 12 turn speculative and hymnic; books 13 to 18 concern the life-cycle rites — marriage, initiation, the funeral. Michael Witzel has argued the healing stanzas of the early books are among the oldest surviving Indo-European magical poetry, and Kenneth Zysk's work on medicine in the Veda treats the text as the oldest record of religious healing in the tradition. Frits Staal traced the compilation to two regions and two styles: the Kuru country of the Paippalāda school, composing in Rigvedic metre, and the Panchala country of the Angirasas and Bhargavas, whose content included what the scholars politely call "medical sorcery."</p>
+<p>So the two wings are not a metaphor added later by commentators. They are two actual priestly families, two regions, two metres, bound into one book.</p>
+<h2>The man Vyasa handed it to</h2>
+<p>When Vyasa divided the Vedic corpus among his disciples, the tradition is consistent about the allocation. The Rigveda went to <strong>Paila</strong>. The Yajurveda went to <strong>Vaishampayana</strong>. The Samaveda went to <strong>Jaimini</strong>. And the Atharvaveda went to <strong>Sumantu</strong>.</p>
+<p>Sumantu is described as belonging to the Atharvan tradition by birth and by school. What he did with what he was given is precise: he <em>arranged</em> it. He took the inherited material of the Atharvan priests — the charms, the amulets, the hymns of the two families — and compiled it into a Samhita, the <strong>Atharva Samhita</strong>. Then he transmitted it to his disciple <strong>Kabandha</strong>.</p>
+<p>He is also credited with a Dharmasutra, a text on customary law, which places him among the small number of rishis whose authority extended from ritual into civil obligation. And the Puranic tradition preserves one more detail that matters for anyone using this material as practice: the Kuru king <strong>Shatanika</strong> came to Sumantu, on Vyasa's advice, for a long dialogue — and that dialogue between a king and this particular rishi is what the Bhavishya Purana presents as its substance.</p>
+<p>Read that last point carefully. When the tradition wanted to compile a Purana about <em>what is coming</em> — the future, the turning of ages, the fate of dynasties — it did not send the king to a general-purpose sage. It sent him to the compiler of the remedy Veda. The lineage that knows how to remove an affliction is the lineage that is trusted to describe what happens if you don't.</p>
+<h2>Nine chambers, of which two still stand</h2>
+<p>Here the practical structure appears. The <em>Charanavyuha</em>, a later Sanskrit text on the schools of the Vedas, records that the Atharvaveda once had <strong>nine shakhas</strong> — nine branches, nine recensions, nine separate transmissions of the same knowledge:</p>
+<p><strong>Paippalāda, Stauda, Mauda, Śaunakīya, Jājala, Jalada, Brahmavada, Devadarśa, and Cāraṇavaidyā.</strong></p>
+<p>Nine. Of those nine, <strong>two survive in usable form</strong>: the Shaunaka recension and the Paippalada recension. The other seven are names in a list.</p>
+<p>Nine branches of the remedy Veda, seven of them lost — this is the most useful fact in the entire article, because it explains a pattern every practitioner eventually notices. The remedies that circulate publicly are almost all from one wing of one branch: the Shaunaka, and mostly its gentler material. The fierce material, and the material of the Paippalada — which preserves some of the oldest and strangest stanzas — is barely represented in popular practice at all.</p>
+<p>The loss is not only textual. Each shakha carried its own <em>prayoga</em>, its own application manual. What survives as a ritual manual for the Shaunaka branch is the <strong>Kauśika Sūtra</strong>, the text that tells you what to do with a hymn: which plant, which day, which direction, which knot. Alongside it stand the <strong>Vaitāna Sūtra</strong> for the solemn rites, a supplement of Atharvan <em>prāyaścittas</em> — expiations, the corrective rites for when a ritual has gone wrong — and the <em>Pariśiṣṭhas</em>, the appendix material on omens, portents and timing. The Atharvaveda also has its own Brahmana, the <strong>Gopatha Brāhmaṇa</strong>.</p>
+<p>A Veda with a manual, an expiation appendix and an omen appendix is not a book of poetry. It is an operating system, and Sumantu is the name attached to its first assembly.</p>
+<h2>What the two wings actually do</h2>
+<p>Once you see the architecture, the ritual logic becomes obvious and almost mechanical.</p>
+<p><strong>The left wing — Atharvan, the auspicious side — appeases.</strong> It is water offered, grain given, ghee burnt, a name recited, a fast held. It works on the <em>relationship</em> between you and the graha. Its form is cooling. Its aim is that the planet stops wanting something from you.</p>
+<p><strong>The right wing — Angiras, the fierce side — removes.</strong> It is mustard seed thrown into water, a herb used to sweep the doorway and then carried out and discarded, a knot tied, a formula spoken <em>at</em> the affliction rather than <em>to</em> the deity. It works on the <em>thing itself</em> — the fever, the fear, the influence, the intruder. Its form is expulsive. Its aim is that the affliction leaves the house.</p>
+<p>One wing alone is a broken remedy. Appeasement without removal leaves the condition in place with better manners. Removal without appeasement is the "medical sorcery" the orthodox tradition was right to be nervous about: you have driven something out and given nothing in its place, and the space refills.</p>
+<p><strong>Sumantu's shield is the two wings used together, one planet at a time, in a fixed order.</strong> Nine nights, nine chambers, two actions per chamber. That is the entire structure.</p>
+<h2>Three charms that show the mechanism</h2>
+<p>The Atharvaveda's healing material is not vague blessing. It is specific, and specific in a way that maps onto jyotish with unusual neatness. Three documented examples show how the two wings work in practice.</p>
+<p><strong>For bone, joint and structural complaints — Atharvaveda 4.15, Paippalada recension.</strong> The hymn is a charm for joining what has been separated: <em>"Let marrow come together with marrow, let bone grow over together with bone. We put together your sinew with sinew, let skin grow with skin."</em> This is the classical material for the class of affliction jyotish assigns to <strong>Shani</strong> — bone, joint, degeneration, the slow structural complaint, the injury that does not fully heal. The Atharva response is not to strengthen Saturn but to <em>reassemble</em> what Saturn has taken apart, recited over the affected body with the hand laid on the site.</p>
+<p><strong>For fever and systemic heat — Atharvaveda 5.21, Paippalada recension.</strong> The ten-days' fever charm, addressed to <em>takman</em>, the fever itself: <em>"Heaven our father, and Earth our mother, Agni the men-watcher, let them send the ten days' fever far away from us... Do not harm our grown-up men, do not harm our grown-up women, do not harm our boys, do not harm our girls."</em> Note the grammar: the fever is addressed directly, told to go elsewhere, and named as a guest who has overstayed. This is the <strong>Surya</strong> pattern in its acute form — heat that has become an affliction, burning without warming — and also the standard material for <strong>Mangala</strong> fevers and inflammatory conditions. The charm even specifies the direction of departure. Directional dismissal is the Angiras wing in its purest form.</p>
+<p><strong>For chronic depletion and slow recovery — Atharvaveda 8.7.</strong> The great hymn to the healing plants, close kin to Rigveda 10.97: <em>"The tawny colored, and the pale, the variegated and the red, the dusky tinted, and the black — all Plants we summon hitherward... Therewith deliver this man here from this consumption, O ye Plants: so I prepare the remedy."</em> This is the material for <strong>Chandra</strong> affliction — depletion, fluid loss, sleep loss, the slow wasting that no single disease explains — and for the general class of "no diagnosis, but the body is losing ground." The plants are summoned by colour, which is to say by planetary correspondence, a full three thousand years before anyone wrote a gemstone table.</p>
+<h2>What Sumantu built</h2>
+<p>So what did Sumantu achieve, precisely? He did not compose these charms and he did not invent the two wings. What he did was <strong>assemble them into a single sealed vessel with nine compartments, and put a manual on the lid.</strong></p>
+<p>That is a different and rarer achievement than authorship. Anyone can have a powerful hymn. What a lineage needs is an <em>order</em>: which chamber first, what goes in each, what to do when the rite fails, what to do if the householder dies mid-sequence, which omen means stop. Sumantu's contribution is the container — the Samhita, the school, the Dharmasutra that makes the practice socially legitimate, the transmission to Kabandha that keeps it alive past one generation.</p>
+<p>The shield is the container. That is why the rite below is structured as nine sealed chambers rather than as one long ceremony. You are not performing a big ritual. You are filling nine compartments, one per night, and sealing each before you open the next.</p>
+<h2>Who should do this rite</h2>
+<p>This work is indicated when the affliction is <em>already manifest</em>, not when you are optimising.</p>
+<ul>
+<li>Two or more planets in difficult dignity, or a stack of planets in the 6th, 8th or 12th, and remedies have been tried one planet at a time without holding.</li>
+<li>A running mahadasha of a functionally malefic planet with no relief in the antardasha sequence.</li>
+<li>Recurring physical complaints that match the planet pattern: bone and joint under Saturn, heat and inflammation under Sun and Mars, depletion and sleep under Moon, skin and nerve under Mercury and Rahu.</li>
+<li>A household pattern — repeated illness, money that arrives and vanishes, arguments at fixed intervals — rather than an individual one.</li>
+<li>The specific case the Atharva material was built for: an affliction that behaves like an <em>intruder</em>, arriving without cause, leaving without treatment, and returning.</li>
+</ul>
+<p>Do not do this rite as a first remedy for a single weak planet, and do not do it while a strengthening rite for the same planet is running. Covering and amplifying in the same chamber cancel each other.</p>
+<h2>The working form: the Two-Winged Atharva Navagraha Shield</h2>
+<p>A nine-night sequence, one planet per night, in the standard order, each night with an appeasement wing and a removal wing. It begins on a Sunday and ends on the following Monday, so that the sequence opens with the Sun and closes through the Moon and Ketu.</p>
+<p><strong>What you need before night one</strong></p>
+<ul>
+<li>Nine small earthen lamps, or one lamp relit each night with nine wicks; sesame oil; a clean cotton wick for each night.</li>
+<li>Nine copper vessels, or one copper vessel and nine sets of offerings.</li>
+<li><strong>For the left wing, per planet:</strong> the planet's grain — wheat (Sun), rice (Moon), red lentil <em>masoor</em> (Mars), green gram <em>moong</em> (Mercury), chickpea <em>chana</em> (Jupiter), white gram or rice (Venus), black sesame <em>til</em> (Saturn), black gram <em>urad</em> (Rahu), horse gram <em>kulthi</em> (Ketu). One flower per night: red (Sun, Mars), white (Moon, Venus), green (Mercury), yellow (Jupiter), black or dark blue (Saturn, Rahu), mixed (Ketu). Ghee for the lamp on the left.</li>
+<li><strong>For the right wing, per planet:</strong> a small quantity of <strong>black mustard seed</strong> (<em>sarshapa</em>) — this is the Atharva removal material above all others; a bundle of <strong>apamarga</strong> (<em>Achyranthes aspera</em>) or, if unavailable, dry <em>durva</em> grass; a shallow bowl of clean water that will be thrown away, never reused; a black thread.</li>
+<li>A <strong>kusha grass</strong> mat or a clean woollen or cotton mat; you will sit on the floor facing east.</li>
+<li>One <strong>red or black cloth</strong> to sit on and to cover the finished offerings.</li>
+<li>A notebook. This is not optional. The rite is a count, and a count must be recorded.</li>
+</ul>
+<p><strong>The nine-night sequence, each night after sunset, before sleep</strong></p>
+<ol>
+<li><strong>Bathe and sweep.</strong> Sweep the threshold of the room or the entrance of the house before you begin, and sweep <em>toward the door</em>. The direction of the sweep is the right wing's first act. Bathe, wear clean clothes, sit facing east on the mat.</li>
+<li><strong>Sankalpa — name the night, not the wish.</strong> State your name and gotra, then: <em>"This is night [one] of nine, the chamber of [planet]. I hold the appeasement and the removal."</em> Naming the number is the Sumantu move: you are filling a compartment, not petitioning for an outcome.</li>
+<li><strong>Left wing — the appeasement.</strong> Place the copper vessel with water before you. Offer the planet's grain and flower into it while reciting the planet's <em>bija</em> mantra — <strong>oṃ hrāṃ hrīṃ hrauṃ saḥ sūryāya namaḥ</strong> for the Sun, and the corresponding seed for each subsequent night — 108 times, counted on the knuckles or with a mala, not estimated. Light the ghee lamp. Ask for nothing except that the planet accept what has been given. Close this wing by saying: <em>"This wing is complete."</em></li>
+<li><strong>Right wing — the removal.</strong> Now the second bowl, the mustard seed, the herb. Take a pinch of black mustard seed in the right hand. Speak <em>at</em> the affliction, naming it in plain language — "the pain in the left knee," "the thing that keeps waking at third hour," "the debt that will not close." Cast the seed into the water. Do this <strong>nine times</strong>, once for each planet's share of the affliction, saying each time only: <em>"This goes; this does not stay."</em> Then take the apamarga or durva, sweep it across the threshold and across the soles of your own feet, carry it out of the house without looking back, and deposit it at a crossroads or under a tree — never in your own bin, never inside the boundary of the house.</li>
+<li><strong>Seal the chamber.</strong> Take the black thread and tie <strong>one knot</strong>, no more, and say: <em>"Chamber [one], sealed."</em> Put the thread in the notebook. Nine nights, nine knots, nine threads — or one thread with nine knots, which is the traditional form and is better, because you can see the count accumulating.</li>
+<li><strong>Throw out the right-wing water</strong> the same night, away from the house, along with the used herb. The left-wing water and grain from the copper vessel are set aside; on the ninth night all nine are taken to a flowing river or a temple tank and released.</li>
+<li><strong>Eat only after the rite</strong>, and eat something plain. Do not discuss the night's work with anyone before morning.</li>
+</ol>
+<p><strong>The order of the nine chambers:</strong> Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu, Ketu. If you begin on a Sunday, the sequence lands Saturn on the sixth night — a Saturday — which is correct and should not be moved.</p>
+<p><strong>On the ninth night</strong>, after the ninth knot, do the whole sequence once more in a single sitting as a closing recitation, without the removal wing. Then take the nine copper vessels or the nine portions of water and grain to flowing water before sunrise on the tenth day and release them. Keep the knotted thread. Keep the notebook. Wrap the thread around the notebook and put it away where you will not see it daily.</p>
+<p><strong>What to avoid:</strong> no gemstone for any of the nine during the sequence — this is the single most common way the rite is ruined; no alcohol or meat for the nine days; no skipping a night and doubling the next (a missed night restarts the sequence at chamber one, because the chambers are sealed in order); do not perform the removal wing in the morning, and do not perform the appeasement wing after midnight; never keep the used mustard water or the swept herb inside the house overnight.</p>
+<h2>What this rite does and does not do</h2>
+<p>It does not strengthen any planet. It will not raise your Jupiter, open your career, or make a weak Sun into a strong one. If that is what you need, do the strengthening work — the conventional remedies, correctly assessed, are the right tool for that job.</p>
+<p>What it does is <strong>emptying</strong>. Nine chambers are cleared of accumulated planetary demand: the fever told to go, the bone told to reassemble, the intruder told it does not stay. What fills the space afterwards is your own life, conducted without the drag.</p>
+<p>That is the two-winged shield, and it is why the tradition remembers Sumantu not as a poet but as a compiler. The hymns were already there. What was missing was a container with nine compartments, a manual on the lid, and a rishi willing to do the unglamorous work of arranging something that would outlive him — and to hand it to one student, Kabandha, who handed it on.</p>
+<p>Seven of the nine chambers are gone now. Two remain, and that is enough. You do not need all nine branches. You need nine nights, two wings, and the discipline to keep the count.</p>
+<p><em>Next in this series: the remainder of Vyasa's fourfold division — Vaishampayana and the Yajurveda he had to give up, and the quarrel over the violated rite that cost the world a recension.</em></p>
+
+<div class="references">
+<h2>Sources</h2>
+<p>No source URLs were returned by NotebookLM for this run.</p>
+</div>
+        </article>
+    </div>
+
+</body>
+</html>
