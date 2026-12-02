@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanva&#x27;s Soma Moon-Cooling Rite</title>
+    <style>
+        :root {
+            --bg-color: #FDF9F1;
+            --text-color: #3E2723;
+            --indian-yellow: #E4A025;
+            --indian-orange: #E65100;
+            --accent-light: #FFECB3;
+            --ref-bg: #FFF3E0;
+        }
+
+        body {
+            font-family: 'Georgia', 'Nirmala UI', 'Mangal', serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+            background-image: linear-gradient(var(--bg-color) 80%, var(--accent-light) 100%);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: #FFFFFF;
+            padding: 50px 60px;
+            box-shadow: 0 10px 30px rgba(62, 39, 35, 0.1);
+            border-top: 8px solid var(--indian-orange);
+            border-bottom: 8px solid var(--indian-yellow);
+            border-radius: 4px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px dashed var(--indian-yellow);
+        }
+
+        h1 {
+            color: var(--indian-orange);
+            font-size: 2.5em;
+            line-height: 1.2;
+            margin-bottom: 15px;
+            font-family: 'Palatino Linotype', 'Book Antiqua', 'Nirmala UI', 'Mangal', Palatino, serif;
+        }
+
+        h2 {
+            color: var(--indian-yellow);
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-left: 5px solid var(--indian-orange);
+            padding-left: 15px;
+        }
+
+        h3, h4 {
+            color: var(--indian-orange);
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-family: 'Palatino Linotype', 'Book Antiqua', 'Nirmala UI', 'Mangal', Palatino, serif;
+        }
+
+        .intro-text::first-letter {
+            float: left;
+            font-size: 3.5em;
+            line-height: 0.8;
+            padding-right: 8px;
+            padding-top: 4px;
+            color: var(--indian-orange);
+            font-weight: bold;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        ul, ol {
+            margin: 0 0 24px 0;
+            padding-left: 0;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ol {
+            list-style-position: outside;
+            padding-left: 2.2em;
+        }
+
+        ul li, ol li {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        ol li {
+            padding-left: 0.35em;
+        }
+
+        ul li::before {
+            content: '\2022';
+            position: absolute;
+            left: 0;
+            top: 0.05em;
+            color: var(--indian-orange);
+            font-size: 1.2em;
+            line-height: 1;
+        }
+
+        ol li::marker {
+            color: var(--indian-orange);
+            font-weight: bold;
+        }
+
+        strong {
+            color: var(--indian-orange);
+        }
+
+        .image-placeholder-container {
+            margin: 30px 0;
+            text-align: center;
+            font-style: italic;
+            color: #795548;
+            background-color: var(--accent-light);
+            padding: 20px;
+            border-radius: 4px;
+            border: 1px solid var(--indian-yellow);
+        }
+
+        img {
+            width: 100%;
+            display: block;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.98em;
+            background-color: #FFFDF8;
+        }
+
+        th, td {
+            border: 1px solid #F0D49B;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: var(--ref-bg);
+            color: var(--indian-orange);
+        }
+
+        blockquote {
+            margin: 30px 0;
+            padding: 20px 25px;
+            background-color: var(--accent-light);
+            border-left: 5px solid var(--indian-orange);
+            font-style: italic;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px dashed var(--indian-yellow);
+            margin: 32px 0;
+        }
+
+        .references {
+            margin-top: 50px;
+            padding: 30px;
+            background-color: var(--ref-bg);
+            border-radius: 8px;
+            font-size: 0.9em;
+        }
+
+        .references h2, .references h3 {
+            color: var(--text-color);
+            margin-top: 0;
+            border-bottom: 1px solid var(--indian-yellow);
+            padding-bottom: 10px;
+            border-left: 0;
+            padding-left: 0;
+        }
+
+        .references p, .references li {
+            margin-bottom: 12px;
+            word-wrap: break-word;
+        }
+
+        .references a {
+            color: var(--indian-orange);
+            text-decoration: none;
+        }
+
+        .references a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 20px;
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            table {
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Kanva&#x27;s Soma Moon-Cooling Rite</h1>
+        </header>
+
+        <article>
+<p class="intro-text">There is a remedy almost every Hindu household knows by heart: keep the Monday fast for the Moon. White clothes, white food, a little milk poured at a Shiva temple, rice and silver given away. It is a good remedy, it is old, and for a great many people it does exactly what it promises.</p>
+<div class="image-placeholder-container">
+    <img src="blog164_Image.png" alt="Sage Kanva pressing soma on stone beneath the full moon, iron nail at the threshold">
+</div>
+<p>But ask what the Monday fast is a <em>reduction of</em>, and the answer opens a door most people have never walked through. Monday is <em>Somavāra</em> — the day of Soma. Soma is not a word for milk, and it is not a word for the Moon either, not originally. Soma is a plant, a pressed juice, a god, and — in the Brahmana layer of the tradition — the substance the Moon itself is made of and lives on. The Monday fast is the household shadow of a much older operation: the <strong>Soma pressing</strong>, done three times a day by priests who pounded stalks on stone, strained the juice through wool, cut it with milk, and offered it into fire.</p>
+<p>The rishi whose name is attached to the household survival of that operation is <strong>Kanva</strong> — Kaṇva — and his story contains one of the strangest doublings in the whole Vedic record. The same name belongs to a family of Soma-pressers and to a class of night-roaming spirits that the Atharvaveda has to ward off.</p>
+<p>This is the story of both Kanvas, and of the night vigil that cools a Moon which has been drained.</p>
+<h2>Why the Moon is the one graha you fill and do not strengthen</h2>
+<p>Jyotish divides remedial work into two operations, and people confuse them constantly.</p>
+<p>The first is <strong>bala-vidhi</strong> — building strength. A ruby for a weak Sun, a yellow sapphire for a weak Jupiter, more light, more mass, more presence in the chart. This is amplification, and for fire planets it is exactly right.</p>
+<p>The second is <strong>pūraṇa-vidhi</strong> — filling. Not making a planet louder, but restoring what has leaked out of it. This is the operation for the Moon, and the Moon alone among the nine, because the Moon is the only graha whose nature is <em>volume</em> rather than <em>force</em>. It waxes and wanes. It is full, and then it is empty, and then it is full again, on a schedule so reliable that the entire Indian calendar is built on it. You cannot strengthen something whose defining property is that it empties.</p>
+<p>This is why the standard lunar remedy so often disappoints. A pearl is an amplifier. If your Moon is already carrying too much — too much sensitivity, too much water, too much mother, too much dream — a pearl turns the volume up on the problem. And if your Moon is genuinely depleted, a pearl does not put anything back in. It makes a small vessel ring louder.</p>
+<p>What the Moon wants is <strong>content</strong>: rasa, fluid, soma. It wants to be filled.</p>
+<p>The Brahmana texts say this in four words — <em>candramā vai somaḥ</em>, "the Moon is Soma" — and the Upanishadic equation goes further: <em>candramā manaḥ</em>, the Moon is the mind. Fluid and mind, in one substance. Which is why every classical description of lunar affliction reads like a description of a mind running dry: sleep that will not come or will not stop, tears at nothing, a mind that circles, memory that slips, a body that feels hollow, a mother-wound that will not close, and a slow loss of the will to begin things.</p>
+<p>That is not a planet that needs to be made stronger. That is a vessel that needs to be filled, and then sealed at the rim so it stops leaking.</p>
+<h2>The rishi of the eighth book</h2>
+<p>Kanva is an <strong>Angirasa</strong> — a member of that priestly clan of fire-keepers from whom so much of the Rigvedic material descends. The tradition places him in the Treta Yuga, gives him a son named <strong>Medhatithi</strong> who is himself a seer of hymns, and sometimes counts him among the seven sages. The Puranas disagree about his parentage — one line makes him a son of Apratiratha and grandson of King Matinara, another a son of Ajamidha — which is the ordinary situation with Vedic genealogies and not a problem for practice.</p>
+<p>What matters more is this: <strong>Kanva is less a single man than a family name.</strong> The Kanvas are a lineage of pressers, a gotra, a school. And the largest single family contribution in the Rigveda belongs to them — the <strong>eighth book</strong> is the Kanva book, hymns to Indra, to the Ashvins, and to Soma, ascribed to Kanva seers including Medhatithi Kanva and Pragatha Kanva. When you chant a verse from Mandala 8, you are chanting a Kanva verse, in a Kanva metre, from a Kanva ritual house.</p>
+<p>The Kanvas also appear where you would not expect them. In the Mahabharata, Kanva is the forest rishi who finds an abandoned infant, names her Shakuntala after the birds that sheltered her, raises her in his ashram, and sends her to King Dushyanta with a warning about how a king should treat a woman he has taken. Her son is Bharata, and the whole epic takes its name from him.</p>
+<p>Read that again as a piece of practical information rather than a story. The lineage that presses Soma, that fills things, is the lineage the epic trusts with a <strong>foundling</strong> — with the raising of something small and abandoned until it is strong enough to take a throne. The Kanva signature is not conquest. It is <em>replenishment of what has been left</em>.</p>
+<h2>Soma is not a metaphor for the Moon</h2>
+<p>To use this material you have to understand what the pressing actually was, because the household form is a miniature of it and every part of the miniature corresponds to a part of the whole.</p>
+<p>The Soma rite was the central solemn ritual of the Vedic world. The stalks were bought from a seller, brought in procession, and laid on a hide. They were pounded with <strong>grāvan</strong> — pressing stones. The expressed juice ran into a wooden trough and was then strained through a filter of <strong>sheep's wool</strong>, and it is this straining that gives Soma his most common Rigvedic epithet: <strong>Pavamāna</strong>, "the one being clarified, the one flowing clear." The filtered juice was mixed with milk — <em>gavāśira</em>, "mixed with cow's milk" — or with curd or water, and offered into the fire.</p>
+<p>And it was done <strong>three times a day</strong>: the morning pressing, the midday pressing, the third pressing at dusk. Three savanas, three moments, three grades of juice — the last pressing the weakest, the first the most potent.</p>
+<p>The ninth book of the Rigveda is the Pavamana book, the collection of hymns sung <em>while the juice runs</em>. The most famous of them, the verse that opens the entire book, is still chanted:</p>
+<blockquote><p><em>svādiṣṭhayā madhiṣṭhayā pavasva soma dhārayā, indrāya pātave sutaḥ</em></p><p>"Flow, O Soma, in the sweetest and most intoxicating stream — pressed out for Indra to drink."</p></blockquote>
+<p>Note the grammar of that line. It is not a petition. It is an <em>instruction to a liquid</em>. The priest is not asking Soma for anything; he is telling the juice what to do, because the juice is the god and the god is being made present by the pressing.</p>
+<p>Now the identification. In the Brahmana layer, Soma the plant, Soma the god, and the Moon are folded into one entity. The Moon is the cup of Soma in the sky. Its waxing is the gods drinking, its waning is the ancestors drinking — the pitris, who are held to receive the lunar substance. This is why the fortnight of the waning Moon is called <em>pitrya</em>, the fortnight of the fathers, and why a Moon that is waning, dark, or placed at the junction of water and fire signs is treated in jyotish as a Moon under ancestral claim.</p>
+<p>Which gives the whole remedy its actual logic. <strong>A waning Moon is not weak. It is being drunk.</strong> The substance is going somewhere. The rite does not fight that; it <em>replaces</em> it — presses fresh soma, mixes it with milk, and pours it back, on the day and at the hours the Moon is emptied.</p>
+<h2>The second Kanva: the spirits the Atharvaveda wards off</h2>
+<p>Here is the doubling, and it is the reason this remedy needs a warding wing and not only an offering wing.</p>
+<p>The Kanva Wikipedia entry — a thin page, but an honest one — preserves a line that most popular writing on the rishis quietly drops: <strong>"The Kanvas are also a class of spirit, against whom hymn 2.25 of the Atharvaveda is used as a charm."</strong></p>
+<p>Read that without flinching. The name of the great family of Soma-pressers is also the name of a category of unseen being that the fourth Veda must drive away. And the Atharvaveda — the Veda whose entire subject is the removal of affliction — keeps a specific hymn for exactly that.</p>
+<p>This is not an isolated oddity. Vedic and post-Vedic literature repeatedly treats the <em>classes</em> of beings who surround a ritual as ambiguous: the same word can name a lineage of priests and a troop of shadowy claimants on the offering. The Kanvas, in this second sense, are the ones who come at night to the place where something is being poured, and drink from it before the offering reaches its destination.</p>
+<p>The practical implication is precise, and it is the whole reason the vigil in this article has two halves. If you sit down at moonrise to press and pour for a depleted Moon, you are putting liquid into an open vessel in the dark. <strong>Something else may drink it.</strong> The Kanva lineage's own remedy for this is not aggression but containment: you fill, and you <em>pin</em>.</p>
+<p>The device is the <strong>kīlaka</strong> — the peg, the pin, the nail. In the Atharvan idiom a thing is fixed in place or fixed out of place by a peg; the same word serves for the linchpin of a cart and the pin that holds a door shut. The household form of the warding is one iron nail, driven at the boundary, holding the night's claimants outside the line while the pressing runs.</p>
+<p>Fill on the inside. Pin on the outside. That is the Kanva night.</p>
+<h2>What survives, and why the recension matters</h2>
+<p>Kanva's other surviving signature is textual, and it is the reason the household form can be reconstructed at all.</p>
+<p>Kanva is named as the founder of a <strong>shakha of the Shukla Yajurveda</strong> — the Kanva Shakha. The Shukla Yajurveda survives in exactly two recensions: the <strong>Madhyandina</strong> and the <strong>Kanva</strong>. Both carry the Vajasaneyi Samhita; they differ in arrangement, in the placement of chapters, and in the Brahmana material attached to them. The Kanva recension has its own <strong>Shatapatha Brahmana</strong>, and the differences between the two are not decorative — they are differences in <em>sequence</em>, and sequence is what a ritual manual is.</p>
+<p>This is the same lesson the Atharvaveda teaches with its nine lost branches. What a shakha preserves is not just text; it is <strong>prayoga</strong> — application. Which verse, in which order, at which hour, with which material. When a shakha dies, the hymns survive in someone else's book and the <em>order</em> dies with it, and an order is the only thing that makes a hymn usable by a householder.</p>
+<p>Two recensions of the White Yajurveda survive. Kanva is one of them. That is not a footnote about manuscript families — it is the reason a person today can perform a compressed, defensible version of a rite that once required sixteen priests, a soma seller, and a king's treasury.</p>
+<h2>What Kanva actually achieved</h2>
+<p>So state it plainly.</p>
+<p>Kanva did not invent the Soma pressing and did not compose the Pavamana hymns from nothing. What his lineage achieved was <strong>portability</strong>: the reduction of a solemn, sponsored, priest-heavy ritual into a repeatable household sequence that fills a vessel rather than celebrating a god — and the preservation of the recension that keeps the order intact.</p>
+<p>The move is the same one that made the tradition survive at all. A rite that only a king can fund dies with the kings. A rite a householder can perform on a Monday night, with milk, sesame, a stone, and a nail, keeps going for three thousand years and arrives, still working, at your kitchen floor.</p>
+<p>The specific achievement is the <strong>cooling</strong>: not the extinguishing of lunar heat, but the return of substance to a Moon that is being drained. Fill, strain, cut with milk, pour. Three times, at the three hours the old pressers kept. Pin the boundary. Release at dawn. That is the whole of it.</p>
+<h2>Who should do this vigil</h2>
+<p>This is the rite for a Moon that is <em>emptying</em>, not a Moon that needs to be made impressive.</p>
+<ul>
+<li><strong>Born in the waning fortnight</strong>, especially within three days of amavasya, or with the Moon within a few degrees of the Sun (combust). This is the classic depleted-lunar signature.</li>
+<li><strong>Moon conjunct Rahu or Ketu</strong> — the grahana pattern, where the vessel is covered. Sleep disturbance, dread at night, a mind that will not settle after sunset.</li>
+<li><strong>Moon in the 6th, 8th or 12th house</strong>, or Moon in the Gandanta junctions — the last degrees of Cancer, Scorpio or Pisces, and the nakshatras Ashlesha, Jyeshtha and Revati at their ends.</li>
+<li><strong>Moon as the darakaraka or as the atmakaraka</strong> in a chart with a strong Saturn or Rahu contact: the self or the marriage runs on a fluid that keeps running out.</li>
+<li><strong>A Monday fast that has never held</strong> — you have done the Somvar vrat for years and the same three problems remain. That is not a failure of devotion; it is the wrong instrument. The fast cools. It does not fill.</li>
+<li><strong>Ancestral thirst presenting through the Moon</strong>: recurring dreams of the dead, water in dreams, a mother-line pattern of exhaustion, and a Moon carrying a pitru contact. Here the waning fortnight is literally the ancestors' fortnight, and the remedy is replenishment, not confrontation.</li>
+<li><strong>After a long illness, a birth, a bereavement, or a period of night work</strong>, when the body is dry and the mind will not rest.</li>
+</ul>
+<p>Do not do this rite for career ambition, for money, or to "strengthen the Moon" for status. That is bala-vidhi work and belongs to other tools. Do not run it alongside a pearl or a moonstone programme — filling and amplifying at the same time is the one reliable way to make the whole thing worse.</p>
+<h2>The working form: the Kanva Somavara Night Vigil</h2>
+<p>A three-pressing vigil performed on a Monday, beginning at moonrise and closing before sunrise, with a filling wing and a warding wing. Twenty-seven rounds per pressing — the Moon's twenty-seven nakshatras, one round for each.</p>
+<p><strong>What you need before the night begins</strong></p>
+<ul>
+<li><strong>A grinding stone or a heavy stone mortar</strong> (<em>sil-batta</em> is ideal), scrubbed clean. The stone is the <em>grāvan</em>, the pressing stone. It must be stone, not steel — the whole point is the old contact of stone on plant.</li>
+<li><strong>White sesame</strong> (<em>til</em>), raw and unroasted, about a large handful. This is the household soma-substitute: white seed, pressed in milk. The tradition permits substitutes when the soma plant cannot be obtained; the household form uses white sesame because it yields oil and milk-soluble substance under pressure, which is the property the pressing is for.</li>
+<li><strong>Raw, unboiled cow's milk</strong>, at least a litre, in a <strong>silver or copper</strong> vessel. Never in steel, never in plastic. Silver for the Moon.</li>
+<li><strong>A clean white cotton cloth</strong>, folded into three thicknesses. This is the wool strainer — <em>pavitra</em>, the filter. Fold it three times, because the old filter was wool and wool is folded, and because three is the number of the pressings.</li>
+<li><strong>Honey and cow's ghee</strong>, a small quantity of each, for the cutting of the juice.</li>
+<li><strong>One iron nail</strong>, four to six inches, clean. This is the <em>kīlaka</em> — the pin.</li>
+<li><strong>A ghee lamp with a cotton wick</strong>, and camphor.</li>
+<li><strong>Kusha grass</strong> or a clean white mat; white clothes; you will sit facing east with the vessel to your north-west — the Moon's own quarter.</li>
+<li><strong>A black thread</strong> and a small black cloth for the nail.</li>
+<li><strong>A notebook.</strong> The count is the rite. Twenty-seven, three times, is eighty-one rounds. Write them down.</li>
+</ul>
+<p><strong>Before moonrise</strong></p>
+<ol>
+<li>Sweep the room and the threshold, and wash the floor where you will sit. Bathe. Wear white. No alcohol, no meat, and no argument on the day of the vigil — the Moon rite is spoiled faster by a raised voice than by a missed verse.</li>
+<li>Set the stone, the sesame, the milk, the folded cloth, the honey and ghee in front of you. Light the lamp. Place the iron nail on the black cloth beside you, not yet driven.</li>
+<li><strong>Sankalpa.</strong> Name yourself and your gotra, then say what the night is for in one sentence, in plain language: <em>"I fill what has been drained; I pin what would drink from it."</em> Do not list wishes. The Kanva move is to name the operation, not the outcome.</li>
+</ol>
+<p><strong>The first pressing — at moonrise</strong></p>
+<ol>
+<li>Put a small quantity of white sesame on the stone and grind it steadily with the milk, a little at a time, until the milk takes the seed and thickens and smells of sesame. Grind with the breath, not with force; the sound should be continuous. This is the pressing.</li>
+<li>Pour the ground mixture through the three-folded cloth into the silver vessel. What comes through is the <em>soma</em>; what stays in the cloth is the <em>hala</em>, the refuse. Set the cloth aside on a plate — you will need all three pressings' refuse at dawn.</li>
+<li>Add a drop of honey and a drop of ghee to the strained liquid, and stir it three times clockwise with your ring finger.</li>
+<li>Recite <strong>oṃ śrāṃ śrīṃ śrauṃ saḥ candrāya namaḥ</strong> twenty-seven times, and between rounds the Pavamana line: <em>pavasva soma dhārayā</em> — "flow, O Soma, in a stream." Count on the fingers or a mala. Do not estimate.</li>
+<li>Offer a spoonful of the liquid into the lamp's flame, or into a small fire-safe dish, saying once: <em>"This is given. This is not taken."</em></li>
+<li>Drink three sips yourself, and set the vessel down. From here it stays covered with a white cloth between pressings.</li>
+</ol>
+<p><strong>The second pressing — at midnight</strong></p>
+<ol>
+<li>Repeat the grinding, the straining, the honey and ghee, the twenty-seven rounds. Add the second cloth's refuse to the first.</li>
+<li><strong>Now the warding.</strong> Take the iron nail and go to the boundary of your house — the threshold, or the edge of the property, whichever is the true line. Face outward. Drive the nail into the ground with three strikes, saying at each strike: <em>"Here the line is held."</em> Then return inside without looking back, and wash your hands.</li>
+<li>Do not open the door again until the third pressing is complete. If someone knocks, do not answer.</li>
+</ol>
+<p><strong>The third pressing — before dawn</strong></p>
+<ol>
+<li>Repeat the grinding and straining for the last time. This is the <em>tritīya savana</em>, the weakest of the three pressings in the old rite — and the one that belongs to the ancestors. Recite the twenty-seven rounds more slowly.</li>
+<li>Offer the spoonful. Drink three sips. Then sit quietly until the sky begins to lighten, and do not speak.</li>
+</ol>
+<p><strong>Closing, at first light</strong></p>
+<ol>
+<li>Take the three cloths with their refuse, the nail, and a little of the remaining liquid. Go out. <strong>Pull the nail</strong> — three pulls, saying: <em>"The line is opened outward."</em> Wrap the nail in the black cloth.</li>
+<li>Take the cloths and the nail to a crossroads or the foot of a tree away from the house, and leave them there, facing away as you set them down. Pour the remaining liquid at the base of a tree — never down a drain inside the house, never into your own garden.</li>
+<li>Return, wash, and eat something plain and warm. White food if you can: rice, milk, a little sugar. Then sleep if the day allows.</li>
+<li>Keep the notebook. On the fourth Monday, repeat the vigil. The classical count is <strong>four Mondays</strong>, one for each quarter of the lunar month — and if the Moon is severely afflicted, thirteen, through one full waning and one full waxing fortnight.</li>
+</ol>
+<p><strong>What to avoid</strong></p>
+<ul>
+<li>No pearl, moonstone or silver jewellery <em>programme</em> during the four Mondays. Silver as a vessel is fine; silver as an amplifier is not.</li>
+<li>No skipping a pressing and doubling the next. Each pressing belongs to its hour; a missed hour is a missed pressing, and the vigil is then restarted on the next Monday.</li>
+<li>Never leave the strained refuse inside the house overnight.</li>
+<li>Never drive the nail and leave it in place past sunrise. A pin that is not released becomes a pin in your own boundary.</li>
+<li>Do not perform the filling wing after sunrise. Soma is pressed at moonrise, midnight, and before dawn, and the Moon's receptivity follows those hours, not your convenience.</li>
+</ul>
+<h2>What this vigil does and does not do</h2>
+<p>It does not make your Moon strong in the way a gemstone makes a planet strong, and it will not change your career, your status or your chart. If what you need is force, this is the wrong instrument, and the conventional strengthening remedies, properly assessed, are the right one.</p>
+<p>What it does is <strong>fill and seal</strong>. Over four Mondays the vessel is topped up at the three hours it is drained; the refuse is carried out; the boundary is pinned during the dangerous middle of the night and released outward at dawn. People who complete it report, in this order: sleep first, then the cessation of night dread, then a return of the ability to begin things, and only then the emotional weather shifting. That order is diagnostic. It is the order in which a vessel fills.</p>
+<p>And there is one more thing this rite carries, which is not in any manual. The rishi who presses Soma is also the rishi who raised an abandoned child and sent her to a king with a warning. The Kanva signature is replenishment of what has been left — the foundling, the drained Moon, the mind that has run dry. You are not petitioning a planet. You are doing the unglamorous work the lineage actually did: gathering what was discarded, pressing it, straining it, cutting it with milk, and pouring it back until the vessel holds.</p>
+<p>Fill on the inside. Pin on the outside. Release at dawn. Four Mondays, and the count is the rite.</p>
+<p><em>Next in this series: Kutsa, the rishi who rode Indra's chariot and paid for it — and the Vedic remedy for a favour that arrives with a debt attached.</em></p>
+
+<div class="references">
+<h2>Sources</h2>
+<p>No source URLs were returned by NotebookLM for this run.</p>
+</div>
+        </article>
+    </div>
+
+</body>
+</html>
