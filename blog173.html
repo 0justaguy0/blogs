@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agastya&#x27;s Vindhya Stambhana Rite</title>
+    <style>
+        :root {
+            --bg-color: #FDF9F1;
+            --text-color: #3E2723;
+            --indian-yellow: #E4A025;
+            --indian-orange: #E65100;
+            --accent-light: #FFECB3;
+            --ref-bg: #FFF3E0;
+        }
+
+        body {
+            font-family: 'Georgia', 'Nirmala UI', 'Mangal', serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+            background-image: linear-gradient(var(--bg-color) 80%, var(--accent-light) 100%);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: #FFFFFF;
+            padding: 50px 60px;
+            box-shadow: 0 10px 30px rgba(62, 39, 35, 0.1);
+            border-top: 8px solid var(--indian-orange);
+            border-bottom: 8px solid var(--indian-yellow);
+            border-radius: 4px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px dashed var(--indian-yellow);
+        }
+
+        h1 {
+            color: var(--indian-orange);
+            font-size: 2.5em;
+            line-height: 1.2;
+            margin-bottom: 15px;
+            font-family: 'Palatino Linotype', 'Book Antiqua', 'Nirmala UI', 'Mangal', Palatino, serif;
+        }
+
+        h2 {
+            color: var(--indian-yellow);
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-left: 5px solid var(--indian-orange);
+            padding-left: 15px;
+        }
+
+        h3, h4 {
+            color: var(--indian-orange);
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-family: 'Palatino Linotype', 'Book Antiqua', 'Nirmala UI', 'Mangal', Palatino, serif;
+        }
+
+        .intro-text::first-letter {
+            float: left;
+            font-size: 3.5em;
+            line-height: 0.8;
+            padding-right: 8px;
+            padding-top: 4px;
+            color: var(--indian-orange);
+            font-weight: bold;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        ul, ol {
+            margin: 0 0 24px 0;
+            padding-left: 0;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ol {
+            list-style-position: outside;
+            padding-left: 2.2em;
+        }
+
+        ul li, ol li {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        ol li {
+            padding-left: 0.35em;
+        }
+
+        ul li::before {
+            content: '\2022';
+            position: absolute;
+            left: 0;
+            top: 0.05em;
+            color: var(--indian-orange);
+            font-size: 1.2em;
+            line-height: 1;
+        }
+
+        ol li::marker {
+            color: var(--indian-orange);
+            font-weight: bold;
+        }
+
+        strong {
+            color: var(--indian-orange);
+        }
+
+        .image-placeholder-container {
+            margin: 30px 0;
+            text-align: center;
+            font-style: italic;
+            color: #795548;
+            background-color: var(--accent-light);
+            padding: 20px;
+            border-radius: 4px;
+            border: 1px solid var(--indian-yellow);
+        }
+
+        img {
+            width: 100%;
+            display: block;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.98em;
+            background-color: #FFFDF8;
+        }
+
+        th, td {
+            border: 1px solid #F0D49B;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: var(--ref-bg);
+            color: var(--indian-orange);
+        }
+
+        blockquote {
+            margin: 30px 0;
+            padding: 20px 25px;
+            background-color: var(--accent-light);
+            border-left: 5px solid var(--indian-orange);
+            font-style: italic;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px dashed var(--indian-yellow);
+            margin: 32px 0;
+        }
+
+        .references {
+            margin-top: 50px;
+            padding: 30px;
+            background-color: var(--ref-bg);
+            border-radius: 8px;
+            font-size: 0.9em;
+        }
+
+        .references h2, .references h3 {
+            color: var(--text-color);
+            margin-top: 0;
+            border-bottom: 1px solid var(--indian-yellow);
+            padding-bottom: 10px;
+            border-left: 0;
+            padding-left: 0;
+        }
+
+        .references p, .references li {
+            margin-bottom: 12px;
+            word-wrap: break-word;
+        }
+
+        .references a {
+            color: var(--indian-orange);
+            text-decoration: none;
+        }
+
+        .references a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 20px;
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            table {
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Agastya&#x27;s Vindhya Stambhana Rite</h1>
+        </header>
+
+        <article>
+<h2>The image: a mountain that grew because nobody was watching it</h2>
+<p class="intro-text">The story is told twice, once in the Ramayana and once in the Mahabharata, and both times it is put in the mouth of someone praising Agastya to a king who has lost his kingdom.</p>
+<div class="image-placeholder-container">
+    <img src="blog173_Image.png" alt="Sage Agastya halting the rising Vindhya mountain as the sun&#x27;s southern road reopens">
+</div>
+<p><strong>The Vindhya range</strong> — the long spine of hills that separates the north of India from the south — began to grow. Not because it was evil. Because it was <strong>proud</strong>. It watched the sun and the moon circle Mount Meru and it wanted the same honour, so it began to lift itself, foot by foot, until it stood across the path of the sun.</p>
+<p>This is the detail that most people skip, and it is the whole point: <strong>the Vindhya did not attack anything.</strong> It simply grew, slowly, in a direction nobody was measuring, and one morning the light did not arrive. Crops failed not from drought but from <strong>shade</strong>. Rivers ran but the water did not warm. Beings could not pass from north to south. The gods went to Agastya because they could not solve it: you cannot fight a mountain. It has no head to cut and no army to rout.</p>
+<p>Agastya did not fight it either. He walked up to it and said, in effect: <strong>stay where you are, bow down, and wait for me — I am going south, and I will come back this way.</strong></p>
+<p>Then he went south. And he never came back.</p>
+<p>So the Vindhya is still bowed. Still waiting. Still, in the language of the Puranas, <em>not growing</em>.</p>
+<p>That is the remedy, and it is entirely made of two moves: <strong>a command that freezes growth, and a departure that never returns.</strong></p>
+<h2>What the epics actually say</h2>
+<ul>
+<li>In the <strong>Ramayana</strong>, Rama — standing in the Dandaka forest on the southern slopes of the Vindhya — describes Agastya as the sage <strong>"who asked the Vindhya mountains to lower themselves so that the Sun, the Moon and living beings could easily pass over them,"</strong> and calls him the one who does what the gods find impossible.</li>
+<li>In the <strong>Mahabharata</strong> (Vana Parva, the Book of the Forest, told by Lomasa to Yudhishthira), Agastya <strong>stops the Vindhya from growing and lowers it</strong> — the same act, in the same order: first the growth is arrested, then the mountain is put down.</li>
+<li>The <strong>Skanda Purana</strong> gives the other half of the migration. When the whole world went north to the Himalayas for Shiva's wedding to Parvati, the earth <strong>tilted</strong> under the weight. Shiva asked Agastya to go south to restore the balance. He went to the Pothigai hills and stayed.</li>
+</ul>
+<p>Put the three together and the rite writes itself. Agastya is the sage who <strong>holds a growing weight still and then carries the balance to the south.</strong> He is never the one who destroys the obstruction. He is the one who makes it <strong>stop growing and stay down.</strong></p>
+<h2>Why a mountain, and not a demon</h2>
+<p>Every other great Vedic sage has an enemy with a name. Agastya has a <strong>geography</strong>.</p>
+<p>That is not an accident of storytelling. It is a diagnosis. Most of the afflictions people bring to a jyotishi are not enemies — there is nobody to blame and nobody to fight. They are <strong>mountains</strong>: a debt that grows a little every quarter, a father's health that declines in steps, a career that stopped moving in a direction nobody recorded, a family property dispute that thickens each year, a chronic condition that was small twelve years ago and now blocks the whole horizon. Nothing attacked. It just <strong>accreted</strong>, in the dark, until the light stopped arriving.</p>
+<p>And the Vindhya has one more property that makes it the perfect emblem: <strong>it was proud, not malicious.</strong> In the Puranic telling, the mountain's fault was comparison — it measured itself against Meru. In a chart, that is vanity, status-anxiety, the need to be seen at the same height as someone else. The obstruction that grows out of comparison is the one that never announces itself as an obstruction.</p>
+<p><strong>This is what the working form below is built on.</strong> Not on defeating the mountain, but on the two things Agastya actually did: <strong>arrest the growth, and move the weight south.</strong></p>
+<h2>Kumbhayoni: why this sage is also a star</h2>
+<p>Agastya's birth is the strangest in the Vedic corpus, and it is the technical key to his rite.</p>
+<p>The gods <strong>Mitra and Varuna</strong> were performing a yajna when the apsara <strong>Urvashi</strong> appeared. Overwhelmed, they lost their seed, and it fell into a <strong>mud pitcher</strong> — a <em>kumbha</em>. From that pot Agastya was born, and from it he takes his names: <strong>Kumbhaja, Kumbhayoni</strong>, "he whose womb was a pot." In some versions his twin is Vasishtha himself.</p>
+<p>Two consequences follow, and both are used in practice:</p>
+<ol>
+<li><strong>His body is a vessel, not a body.</strong> What is born from a pot can <em>hold</em> things — water, heat, poison, an ocean. This is why the same sage can later <strong>drink the sea</strong> to expose the demons hiding in it, and can <strong>digest Vatapi</strong>, the demon who was served as meat and reassembled himself inside the eater's stomach. His jurisdiction is everything that cannot be fought but can be <strong>contained</strong>.</li>
+<li><strong>Kumbha is Aquarius.</strong> The pot is a sign, and the sage born from the pot is the patron of that sign's work: the holding of large, slow, impersonal systems — water, networks, the long future. This matters in remedial practice, because it means <strong>the Agastya remedy is strongest exactly where the modern chart is weakest: in Kumbha, and in any transit that loads Kumbha.</strong></li>
+</ol>
+<p>And he is a star. <strong>Agastya is the Indian name for Canopus</strong>, the second-brightest star in the sky, the one that appears low in the southern horizon. The name is glossed as <em>"the one who brightens in darkness"</em> — the effulgent one. In the south of India, the <strong>heliacal rising of Canopus</strong> (Agastya's appearance after the monsoon) is a calendar event: once Agastya rises, the rains are held back and the waters are said to be purified. That is the astronomical body of the same story — <strong>a light that comes up in the south and, by rising, ends the season of flooding.</strong></p>
+<p>The Ramayana gives the folk etymology precisely: <em>aga</em> (mountain) + <em>gam</em> (to move) — <strong>"the mover of the unmoving."</strong> Not the destroyer of mountains. The one who makes them move.</p>
+<h2>What is missing from the usual telling: he never came back</h2>
+<p>Popular retellings end with "Agastya humbled the mountain." That ending loses the remedy, because the remedy is in the <strong>second</strong> clause.</p>
+<p>Agastya's instruction was conditional: <em>bow until I return.</em> He then migrated south — at Shiva's request, in the Skanda Purana version, to <strong>counterbalance the tilting earth</strong> — and settled in the Pothigai hills, where Tamil tradition makes him the <strong>first Siddhar</strong>, the author of the first Tamil grammar, and the father of Siddha medicine. He is a <em>chiranjivi</em>, one of the long-lived. He has not returned. The condition has never been released.</p>
+<p>Which means the Vindhya is held in a <strong>standing freeze</strong>: not dead, not gone, not growing — <strong>waiting.</strong> The Puranas are describing a state, not an event. And that is exactly what a stambhana does.</p>
+<p><strong>Stambhana</strong> is one of the <em>ṣaṭkarma</em>, the six acts of the tantric repertoire — the one that <strong>immobilises</strong>. Not the one that destroys (<em>māraṇa</em>), not the one that repels (<em>uccāṭana</em>). The mountain is not killed; it is <strong>stopped and held bowed.</strong> For a chronic condition, that is the honest goal, and it is usually the only one available: you do not get to delete the debt, the illness, or the rival. You get to stop it from <strong>growing</strong> and put it under your feet.</p>
+<h2>What "Vindhya dosha" looks like in a chart</h2>
+<p>In remedial practice the Agastya signature is not one placement. It is a <strong>pattern of light arriving late</strong> — the solar principle obstructed by something slow, heavy and accretive.</p>
+<p>The markers, in the order of how strongly they read:</p>
+<ul>
+<li><strong>Sun conjunct Saturn</strong> in one sign (the classic <em>Shani-Surya</em> enmity) — father, authority, government, visibility, and the spine all under a slow compression. The obstruction is <em>legitimate</em>, <em>senior</em>, and <em>patient</em>, exactly like a mountain.</li>
+<li><strong>Sun in the 4th or 10th, aspected by Saturn</strong> — the obstruction sits on the <em>home</em> or on the <em>career</em>, which is where users feel a mountain most.</li>
+<li><strong>Sun with Rahu</strong> — the <em>grahaṇa</em> (eclipse) signature. In the iconography this is literally the sun being swallowed. In life it reads as a public setback that nobody can explain, a reputation shadow, a father-wound with an occult edge.</li>
+<li><strong>Sun in Kumbha (Aquarius), especially with Saturn or Rahu</strong> — the sign of the pot. Here Agastya is <em>native</em>; the remedy works fastest because the sage owns the sign.</li>
+<li><strong>Sun in the 6th, 8th or 12th with any of the above</strong> — the mountain is on the <em>hidden</em> side: debt, litigation, chronic disease, or loss that is not discussed.</li>
+<li><strong>Saturn stationary or retrograde in transit over the natal Sun or the 10th lord</strong> — a moving mountain, the worst kind, and the exact case the rite was built for.</li>
+</ul>
+<p>One caution in reading: the Vindhya signature is <strong>slow</strong>. If the problem arrived in a week, it is not this. Look for something you can date in <strong>years</strong>, that no single remedy has touched, and that everyone in the family has quietly accepted as permanent. That acceptance is the mountain's shadow falling on the household.</p>
+<h2>The two errors people make with this rite</h2>
+<p><strong>First error: trying to remove it.</strong> People ask for the obstacle to be <em>destroyed</em> — the rival ruined, the debt forgiven, the illness erased. That is <em>māraṇa</em> and <em>vidveṣaṇa</em> territory, it is not what Agastya did, and in practice it converts a manageable mountain into an active enemy. The Vindhya was not killed. It was <strong>bowed and frozen.</strong></p>
+<p><strong>Second error: forgetting the southern half.</strong> The rite fails when it is only a freeze. Agastya <em>left</em>. The weight has to be <strong>carried somewhere</strong> — to the south, to the ancestors, to a direction you are not currently occupying. In practice this means the working form has <strong>two arms</strong>: a threshold that holds the growth still, and an offering that moves the accumulated weight off the living house.</p>
+<h2>The working form: the Vindhya-Stambhana of the southern threshold</h2>
+<p><strong>This is a gentle, devotional rite, not a curse.</strong> It is offered to Agastya as a rishi, with water, rice and a lamp. It contains no act against any person. Do it for one cycle of <strong>eleven days</strong>, beginning on a <strong>Sunday</strong> in the waxing fortnight (<em>shukla paksha</em>), ideally when the Moon is in <strong>Hasta</strong> or <strong>Uttara Phalguni</strong>.</p>
+<h3>What you need</h3>
+<ul>
+<li>A <strong>clay plate</strong> and a small mound of <strong>raw rice</strong> (<em>akshata</em>) — this is the mountain.</li>
+<li>A <strong>small copper or brass plate</strong>, or a <strong>diya</strong>, placed behind the rice mound — this is the sun.</li>
+<li>A <strong>mud pot</strong> (<em>kumbha</em>) filled with clean water — this is Agastya's own body, and it stays after the rite.</li>
+<li><strong>Black sesame</strong> (<em>kala til</em>) and <strong>black gram</strong> (<em>urad</em>) — the Saturn substances.</li>
+<li><strong>Kusha grass</strong> or its substitute, <strong>durva</strong> grass.</li>
+<li>Water for <strong>arghya</strong>, in a copper vessel.</li>
+<li>A southern <strong>threshold or wall</strong> of the house — a windowsill, a niche, the floor at the south-west corner of the room you sleep in.</li>
+</ul>
+<h3>Day one: build the mountain</h3>
+<p>Before sunrise, bathe and sit facing <strong>east</strong>. On the clay plate, build the rice mound <strong>by hand, grain by grain</strong>, and as you build it, name the thing that has been growing: the debt, the case, the illness, the silence in the family. Say it plainly, once, out loud. Then place the lamp or copper plate <strong>behind</strong> the mound so that the mound casts its shadow across the metal.</p>
+<p>Now offer <strong>arghya</strong> — pour water from the copper vessel three times, in a thin stream, over the mound, and say:</p>
+<blockquote><p><em>As Agastya stilled the mountain that would not stop growing, be still. Grow no further. Bow.</em></p></blockquote>
+<p>Light the lamp. Let it burn through. Do not touch the mound until the flame is out.</p>
+<p>Then take the mound — rice and all — to the <strong>southern threshold</strong>, place it there, and put the <strong>mud pot of water</strong> beside it. From this moment the south of your house is the mountain's seat, and the pot is the sage standing over it.</p>
+<h3>The mantra</h3>
+<p>One hundred and eight repetitions daily, seated before the pot, on a <strong>rudraksha</strong> or simply with folded hands. The Agastya Gayatri, as used in the rishi traditions:</p>
+<blockquote><p><strong>ॐ कुम्भजाय विद्महे । जितेन्द्रियाय धीमहि । तन्नो अगस्त्यः प्रचोदयात् ॥</strong></p><p><em>Om kumbhajāya vidmahe, jitendriyāya dhīmahi, tanno agastyaḥ pracodayāt.</em></p></blockquote>
+<p>And the short name-mantra, for walking, commuting, or the middle of the night:</p>
+<blockquote><p><strong>ॐ अगस्त्याय नमः</strong> — <em>Om agastyāya namaḥ.</em></p></blockquote>
+<p>If you keep a <strong>sankalpa</strong>, state it in one sentence and keep it identical for all eleven days: <em>"I hold still what has been growing, and I release the weight to the south."</em></p>
+<h3>Days two to ten</h3>
+<ul>
+<li><strong>Before sunrise</strong>: arghya to the mound — three pours, same words.</li>
+<li><strong>108 japa</strong> of the Gayatri, facing the pot and the southern threshold.</li>
+<li><strong>One lamp</strong> at the southern seat, every evening, until it burns out.</li>
+<li><strong>On Saturday</strong> (the Saturn day, the day of the slow and the senior): add a pinch of <strong>black sesame and black gram</strong> to the water in the pot, and offer a little to the sesame at the southern threshold. Do not remove anything.</li>
+<li><strong>On the day of the week ruled by the planet you have identified as the blocker</strong> (Tuesday for Mars, Saturday for Saturn, etc.), keep silence for the first hour after waking. The mountain grows in noise.</li>
+</ul>
+<h3>Day eleven: dissolve the mountain and go south</h3>
+<p>This is the half that most people skip, and it is the operative half.</p>
+<ol>
+<li>Take the rice mound and the pot to <strong>flowing water</strong> — a river, a stream, the sea. Not a drain.</li>
+<li>Offer the rice to the water <strong>without looking back</strong>, saying once: <em>"You were asked to wait. Wait."</em></li>
+<li>Pour the pot out into the flow, keep the <strong>empty pot</strong>, and bring it home. The empty pot is now the sage's seat and stays in the south of the house. Refill it with fresh water every <strong>eleven days</strong>, changing the water, never the pot.</li>
+<li>Give away something <strong>southward</strong> that day: food, cloth, or water to someone who lives to the south of you, or to a temple whose entrance faces south. This is the <em>dakṣiṇā-pravāsa</em> — the "southward departure" — and it is what turns a freeze into a release.</li>
+</ol>
+<h3>What to avoid</h3>
+<ul>
+<li><strong>Do not break or smash the rice mound.</strong> It is not an enemy image.</li>
+<li><strong>Do not perform this rite in someone else's name</strong> to bind them. That converts a stambhana of your own mountain into an act against a person, and the tradition is explicit that such acts return to the doer.</li>
+<li><strong>Do not renew the sankalpa mid-cycle.</strong> If you miss a day, continue the count; do not restart.</li>
+<li><strong>No non-vegetarian food or alcohol</strong> in the house during the eleven days — the rite is a holding of <em>sattva</em>, and the pot must not be made impure.</li>
+</ul>
+<h2>When the blocker is Shani, and when it is Rahu</h2>
+<p>The rite above is general. Two modifications matter.</p>
+<p><strong>If the blocker is Saturn</strong> — Sun-Saturn conjunction, Sade Sati's final phase, or Saturn transiting the 10th — the mountain is <strong>legitimate and senior</strong>. It is not going to be removed by effort, and fighting it makes it heavier. Push the whole cycle onto <strong>Saturdays</strong>, add <strong>til-oil</strong> to the southern lamp (a single drop, not a bath), and on the eleventh day give the sesame and black gram to a labourer, a watchman, or an elderly person — someone whose work is patience. Do not give to a temple on this count; give to <strong>the person who carries weight for a living.</strong></p>
+<p><strong>If the blocker is Rahu</strong> — Sun with Rahu, the eclipse signature — the obstruction is <strong>dark and unnameable</strong>, and the remedy needs a <em>dṛṣṭi</em> (sight) component, because Rahu's whole power is that nobody can see it. Add to the rite: on <strong>day eight</strong>, take the copper plate out at <strong>sunset</strong> and hold it so the last light falls on it, then look at your own reflection in it for one minute, then set it face-down at the southern threshold overnight. In the morning turn it up. This is the simple, old form of <em>grahaṇa-mokṣa</em> — the release of the eclipse — and it is done with a mirror of metal, not a mirror of glass.</p>
+<p>For both, <strong>Agastya's own star is the timing signal.</strong> The tradition watches for <strong>Canopus to rise clear of the southern horizon</strong> — the Agastya <em>udaya</em>. If you can locate the star (it is the bright one low in the south, brightest in the months after the rains), begin the eleven days within a fortnight of its first clear sighting. The star's rising is the original "southern road reopened," and the rite takes its force from the same event it commemorates.</p>
+<h2>Signs the road has reopened</h2>
+<p>The tradition does not look for miracles; it looks for <strong>the mountain losing its shadow</strong>:</p>
+<ul>
+<li>The thing that was growing <strong>stops growing</strong> — the number stops climbing, the case stops adjourning, the decline stops stepping down.</li>
+<li><strong>Morning becomes easier.</strong> The first hour after waking, which was heavy, lightens. That is the sun's road, and it is the first thing to clear.</li>
+<li><strong>The south of the house changes</strong> — a room is used again, a door is opened, a blocked corner is cleared. Households physically reoccupy the direction the rite moved the weight toward.</li>
+<li><strong>Someone senior changes their position.</strong> In Sun-Saturn charts, the father, the boss, or the patriarch who would not move <strong>moves</strong> — even a little. Agastya's whole act was making a <em>senior</em> thing bow.</li>
+<li>You stop <strong>comparing</strong>. The Vindhya's fault was comparison with Meru. When the comparison goes quiet, the mountain has been recognised for what it was.</li>
+</ul>
+<p>Agastya never killed the Vindhya. He made it <strong>wait, bowed, while he walked south and took the balance of the world with him.</strong> That is the whole of this remedy, and it is enough: the light arrives on time, the road between north and south is open, and the mountain — still there, still huge — is <strong>under your feet and no longer growing.</strong></p>
+
+<div class="references">
+<h2>Sources</h2>
+<p>No source URLs were returned by NotebookLM for this run.</p>
+</div>
+        </article>
+    </div>
+
+</body>
+</html>
