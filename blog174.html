@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jahnu&#x27;s Ganga Ear-Release Rite</title>
+    <style>
+        :root {
+            --bg-color: #FDF9F1;
+            --text-color: #3E2723;
+            --indian-yellow: #E4A025;
+            --indian-orange: #E65100;
+            --accent-light: #FFECB3;
+            --ref-bg: #FFF3E0;
+        }
+
+        body {
+            font-family: 'Georgia', 'Nirmala UI', 'Mangal', serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+            background-image: linear-gradient(var(--bg-color) 80%, var(--accent-light) 100%);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: #FFFFFF;
+            padding: 50px 60px;
+            box-shadow: 0 10px 30px rgba(62, 39, 35, 0.1);
+            border-top: 8px solid var(--indian-orange);
+            border-bottom: 8px solid var(--indian-yellow);
+            border-radius: 4px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px dashed var(--indian-yellow);
+        }
+
+        h1 {
+            color: var(--indian-orange);
+            font-size: 2.5em;
+            line-height: 1.2;
+            margin-bottom: 15px;
+            font-family: 'Palatino Linotype', 'Book Antiqua', 'Nirmala UI', 'Mangal', Palatino, serif;
+        }
+
+        h2 {
+            color: var(--indian-yellow);
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-left: 5px solid var(--indian-orange);
+            padding-left: 15px;
+        }
+
+        h3, h4 {
+            color: var(--indian-orange);
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-family: 'Palatino Linotype', 'Book Antiqua', 'Nirmala UI', 'Mangal', Palatino, serif;
+        }
+
+        .intro-text::first-letter {
+            float: left;
+            font-size: 3.5em;
+            line-height: 0.8;
+            padding-right: 8px;
+            padding-top: 4px;
+            color: var(--indian-orange);
+            font-weight: bold;
+        }
+
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1em;
+        }
+
+        ul, ol {
+            margin: 0 0 24px 0;
+            padding-left: 0;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ol {
+            list-style-position: outside;
+            padding-left: 2.2em;
+        }
+
+        ul li, ol li {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        ol li {
+            padding-left: 0.35em;
+        }
+
+        ul li::before {
+            content: '\2022';
+            position: absolute;
+            left: 0;
+            top: 0.05em;
+            color: var(--indian-orange);
+            font-size: 1.2em;
+            line-height: 1;
+        }
+
+        ol li::marker {
+            color: var(--indian-orange);
+            font-weight: bold;
+        }
+
+        strong {
+            color: var(--indian-orange);
+        }
+
+        .image-placeholder-container {
+            margin: 30px 0;
+            text-align: center;
+            font-style: italic;
+            color: #795548;
+            background-color: var(--accent-light);
+            padding: 20px;
+            border-radius: 4px;
+            border: 1px solid var(--indian-yellow);
+        }
+
+        img {
+            width: 100%;
+            display: block;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.98em;
+            background-color: #FFFDF8;
+        }
+
+        th, td {
+            border: 1px solid #F0D49B;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: var(--ref-bg);
+            color: var(--indian-orange);
+        }
+
+        blockquote {
+            margin: 30px 0;
+            padding: 20px 25px;
+            background-color: var(--accent-light);
+            border-left: 5px solid var(--indian-orange);
+            font-style: italic;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px dashed var(--indian-yellow);
+            margin: 32px 0;
+        }
+
+        .references {
+            margin-top: 50px;
+            padding: 30px;
+            background-color: var(--ref-bg);
+            border-radius: 8px;
+            font-size: 0.9em;
+        }
+
+        .references h2, .references h3 {
+            color: var(--text-color);
+            margin-top: 0;
+            border-bottom: 1px solid var(--indian-yellow);
+            padding-bottom: 10px;
+            border-left: 0;
+            padding-left: 0;
+        }
+
+        .references p, .references li {
+            margin-bottom: 12px;
+            word-wrap: break-word;
+        }
+
+        .references a {
+            color: var(--indian-orange);
+            text-decoration: none;
+        }
+
+        .references a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 20px;
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            table {
+                display: block;
+                overflow-x: auto;
+                white-space: nowrap;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Jahnu&#x27;s Ganga Ear-Release Rite</h1>
+        </header>
+
+        <article>
+<h2>The image: a river arrived while a king was finishing the last sacrifice</h2>
+<p class="intro-text">Every other sage in the Ganga story gets a mountain or a lock of hair. Jahnu gets an <strong>ear</strong>.</p>
+<div class="image-placeholder-container">
+    <img src="blog174_Image.png" alt="Sage-king Jahnu releasing the Ganga river from his ear as she flows in a shining stream past his hermitage">
+</div>
+<p>The scene is small and domestic, and that is exactly why it survives. A hermit-king has left his throne, handed the kingdom to his son, and gone to the riverbank to perform the <strong>Sarvamedha</strong> — the "all-offering", the one sacrifice in which the sacrificer gives away everything he owns. It is the last rite a householder can perform. There is nothing after it. You finish it, and you are empty.</p>
+<p>He is near the end of it when the water arrives.</p>
+<p>Not a trickle. The <strong>Ganga</strong>, coming down out of Shiva's hair behind Bhagiratha's penance, hits the plain and does what a river does when it is new and has no banks yet: it spreads. It takes the sacrificial hall. It takes the offerings laid out and already consecrated. It takes, in the Brahma Purana's telling, the <em>fields</em> and the <em>penance</em> both.</p>
+<p>And Jahnu, who has just given away everything, is watching the one thing he had left — a completed sacrifice — be dissolved by a guest who was not invited.</p>
+<p>So he drinks the river.</p>
+<p>Not a mouthful. The whole thing. The Purana is blunt about it: he <strong>condenses the water that flows through the three worlds and drinks it up.</strong> The Ganga disappears from the earth. There is no river. There are dry stones where a river was, and a sage with a river inside him.</p>
+<p>Then the gods arrive, because Bhagiratha's whole project — the release of sixty thousand ancestors who had been burnt to ash and could not be reborn without water — has just been swallowed. They praise Jahnu. They ask. And he relents.</p>
+<p>He lets her out <strong>through his ear</strong>.</p>
+<p>She comes out of the side of his head, and because she came out of him, she becomes his daughter: <strong>Jahnavi</strong>, "she of Jahnu". The river that had flooded his sacrifice leaves by the smallest door in his body, and the world gets its water back — filtered, so to speak, through a listening king.</p>
+<p>That is the remedy, and it is made of three moves: <strong>swallow the flood, hold it, and release it through a narrow and deliberate opening.</strong></p>
+<h2>What the sources actually say</h2>
+<ul>
+<li><strong>Brahma Purana.</strong> Jahnu is born of <strong>Keśinī and Ajamīḍha</strong>, of the <strong>Chandravamsha</strong> — the lunar line. He performs a sacrifice of long duration called the <strong>Sarva-medhāmakha</strong>. Ganga, wanting him as her husband, approaches him "like a humble lady"; he declines; she floods his sacrificial chamber. He curses her: <em>"ere long, reap the fruits of this arrogance of thine. I shall condense your water flourishing in the three worlds and drink it up."</em></li>
+<li><strong>The descent of Ganga (Bhagiratha cycle, Ramayana Bala Kanda, Mahabharata, Bhagavata Purana).</strong> When Ganga comes down and wreaks havoc on Jahnu's fields and penance, he drinks all her waters. The devas pray to him to release her, <strong>so that she can proceed on her mission to release the souls of the ancestors of Bhagiratha.</strong> He relents. <strong>He releases Ganga from his ear.</strong> For this she is called <strong>Jahnavi</strong> — "daughter of Jahnu."</li>
+<li><strong>Harivamsa and Brahma Purana.</strong> Jahnu abdicates in favour of his son <strong>Balākāśva</strong> (sometimes <strong>Ajaka</strong>) and retires to penance. He is also the <strong>husband of Kāverī</strong> — the southern river.</li>
+<li><strong>The name itself.</strong> Traditional glosses read <em>Jahnu</em> from the root <em>hā</em>, "to leave" — <strong>the one who abandons</strong>: the king who walked away from a throne, and then, at the very end, from a river.</li>
+</ul>
+<p>Read those four lines without the poetry and the technical structure appears at once. Jahnu is a <strong>vessel that holds what must not be lost</strong>, a <strong>door that is small on purpose</strong>, and a <strong>north-south marriage of waters</strong>. Those three things are the whole rite below.</p>
+<h2>The four gates of Ganga, and why the last one is human</h2>
+<p>The Gangāvataraṇa is not one event. It is a passage through <strong>four gates</strong>, and every gate is a different kind of permission:</p>
+<ol>
+<li><strong>Viṣṇupadī — the foot of Vishnu.</strong> The river begins as water that touched the highest foot. This is the gate of <em>origin</em>: the thing is holy before it is useful.</li>
+<li><strong>Shiva's jaṭā — the matted hair.</strong> The descent is too violent for the earth to receive, so Shiva takes it in his hair and breaks its fall. This is the gate of <em>capacity</em>: the flood is slowed to something a world can survive.</li>
+<li><strong>The earth — Bhagiratha's road.</strong> The river is led to the sea and to the ashes. This is the gate of <em>purpose</em>: water exists to reach the dead.</li>
+<li><strong>Jahnu's ear — karṇa-randhra.</strong> And here, at the end, after all the cosmic gates, the river passes through <strong>a hole in a human head.</strong></li>
+</ol>
+<p>The tradition puts a human orifice <strong>last</strong>, after the god's foot and the god's hair. That placement is not whimsy. It is a doctrinal statement: <strong>the final filter on grace is a person's ability to hear.</strong> Before a river can reach the ancestors, someone has to be willing to listen to it — and the organ of listening is also the last doorway it passes through.</p>
+<p>This is why the rite below is built on <strong>the ear</strong>, and why it is performed mostly in silence.</p>
+<h2>Why the ear, and not the hand</h2>
+<p>Jyotish assigns each organ a lord and a failure mode, and the ear is the strangest assignment in the body. In the classical correspondence the ear belongs with <strong>Ketu</strong> — the headless one, the graha of holes, of doors, of what enters and leaves without being seen. Ketu is not a planet that gives; Ketu is a planet that <strong>removes the lid</strong>. Ear disease, tinnitus, sudden deafness, the sensation of a blocked channel — these sit in Ketu's jurisdiction, and so does the more common complaint: <strong>hearing nothing when you pray.</strong></p>
+<p>Then there is the nakshatra. <strong>Shravana</strong> (श्रवण) is the twenty-second nakshatra, spanning <strong>10°00′ to 23°20′ of Makara</strong>, ruled by the <strong>Moon</strong>, presided over by <strong>Vishnu</strong>, its symbol the <strong>ear</strong> (and, in the older lists, three footprints — the three strides by which the water was measured out). <em>Shravana</em> means, plainly, <strong>hearing</strong>. In Makara — Saturn's sign — it is the Moon placed inside the house of delay: <strong>the listening that happens in the sign of waiting.</strong></p>
+<p>Which gives the pattern that people actually arrive with at a jyotishi's door:</p>
+<ul>
+<li>A <strong>Makara Moon</strong>, or a Moon in Shravana, that has spent years in Sade Sati and has begun to feel that petitions are going into a wall.</li>
+<li><strong>Ketu in the 2nd, 4th, 8th, 9th or 12th</strong>, or Ketu with the Moon — the "closed door" signature, where devotion is real and response is not.</li>
+<li><strong>Pitru dosha</strong> — Sun with Rahu or Ketu, affliction to the 9th, or a family in which the shraddha has simply been dropped for two generations.</li>
+<li>Water that will not move: <strong>oedema, retention, a monsoon that misses, a canal that silts, a business whose money arrives late and leaves early.</strong></li>
+</ul>
+<p>For all four, the honest diagnosis is the same, and it is Jahnu's: <strong>the flood is present but it is inside somebody, and it has no exit.</strong> Nothing is missing. Everything is stuck.</p>
+<h2>The real fault in the story: he cursed a guest, and the curse became a river</h2>
+<p>Popular retellings make Jahnu a hero who "saved the earth from flooding." That reading throws away the remedy.</p>
+<p>Look at the sequence. Ganga comes to him as a woman asking for marriage; he refuses; she floods his sacrifice; <strong>he curses her</strong>; she descends again later and floods his fields; <strong>he swallows her</strong>; the gods have to <em>pray</em> to him to let her go.</p>
+<p>At every step Jahnu's instrument is <strong>the refusal of flow</strong> — no to the marriage, no to the water, no to the release. And at every step the tradition records that the refusal was <strong>wrong</strong>, and that it had to be undone by someone else's request. The Brahma Purana does not present the swallowing as a triumph. It presents it as the <strong>consequence of a curse spoken in the middle of a rite by a man who had just renounced everything and could not bear one more loss.</strong></p>
+<p>That is the whole psychology of blocked flow, and it is exact:</p>
+<ul>
+<li>The blockage usually begins <strong>at the moment of near-completion</strong> — the deal that dies at signature, the degree that stalls at the last submission, the recovery that reverses in the final week.</li>
+<li>It is usually created by <strong>a curse spoken under pressure</strong> — a sentence said once, in anger, to a person who then became the thing you cannot get past.</li>
+<li>And it is almost always <strong>released not by effort but by petition</strong> — by devas, by others, by the person you wronged, by a priest, by a river. <strong>Jahnu does not undo his own curse. He is asked to.</strong></li>
+</ul>
+<p>That is why the ritual form below has an <strong>asking</strong> at its centre, and why it is done with a small stream of water rather than a large one: the release has to be <strong>narrow enough to be deliberate</strong>.</p>
+<h2>The working form: the Jahnu-Karṇa-Mokṣa, eleven days</h2>
+<p>The name is the rite's own: <em>karṇa</em> (ear) + <em>mokṣa</em> (release). It is a water rite, done at the level of the right ear, in silence, for eleven days. Eleven is chosen because it is the count of the <strong>Rudras</strong> and of the completed <em>Ekādaśinī</em> — the point at which a cycle is considered closed rather than merely continued.</p>
+<h3>What you need</h3>
+<ul>
+<li>A <strong>copper vessel</strong> (<em>tāmra kalasha</em>) with a narrow lip — narrow is the point.</li>
+<li>A second, empty <strong>copper or bronze bowl</strong>.</li>
+<li><strong>Ganga water</strong> — real Ganga jal if you have it, otherwise water from any <strong>flowing</strong> source (river, stream, a well that is in use). Never stagnant water, never water stored for months.</li>
+<li><strong>Raw milk</strong>, a few drops only.</li>
+<li><strong>White rice</strong>, <strong>white flowers</strong> (jasmine, tuberose, or white lotus), <strong>black sesame</strong>, and <strong>sesame oil</strong> with a <strong>cotton wick</strong> for one lamp.</li>
+<li>A piece of <strong>white cloth</strong>, unstitched.</li>
+<li>A <strong>copper plate</strong> (for the mirror portion, if the blocker is Rahu).</li>
+</ul>
+<h3>Day one: the sankalpa, spoken into water</h3>
+<p>Before sunrise, bathe and face <strong>east</strong>. Take water in the right palm. State, in your own words, in this order:</p>
+<ol>
+<li><strong>Who you are</strong> — name, and the gotra of your father's line (say <em>"kashyapa gotra"</em> and the rest if you do not know it; the tradition accepts the received gotra of the family).</li>
+<li><strong>What has stopped.</strong> Not "problems". The specific channel: <em>the file at the department</em>, <em>the water in my father's legs</em>, <em>the money that comes late</em>, <em>the marriage that will not happen</em>, <em>the prayer that is not heard</em>.</li>
+<li><strong>The duration.</strong> Eleven days. Say the end date out loud.</li>
+<li><strong>The limit.</strong> That this is for release of flow and not for binding any person. This clause is not decoration; it is what keeps the rite on the right side of the <em>ṣaṭkarma</em>.</li>
+</ol>
+<p>Pour the palm water out at the base of a plant. Do not wipe it on the ground in front of you.</p>
+<h3>Days one to eleven: the pour at the ear</h3>
+<p>Each morning, before food, before speech if possible:</p>
+<ul>
+<li>Fill the copper vessel with the river water. Add <strong>one drop</strong> of raw milk — one, not a spoonful. The milk is the <em>payas</em>, the offering, and Jahnu's own line is the lunar line, the line of the moon and of milk.</li>
+<li>Sit facing <strong>east</strong>. Hold the copper vessel at the level of the <strong>right ear</strong>, a hand's width away. <strong>Do not touch the ear with the metal.</strong></li>
+<li>Recite <strong>eleven times</strong>: <em>oṃ jāhnavyai namaḥ</em> — "Om, to Jahnavi." This is the river's own name as Jahnu's daughter, and it is a name from the tradition, not a construction.</li>
+<li>Then, tilting the vessel, let the water fall in a <strong>thin, unbroken thread</strong> into the empty bowl, and say once: <em>jahnu-karṇa-mokṣāya namaḥ</em> — "to the release of Jahnu's ear." This line is the rite's working name, and it is spoken only while the stream is falling. A stream that breaks, sputters or stops is read as a diagnostic: the channel is not yet open, and the day's count is <em>not</em> advanced.</li>
+<li>When the vessel is empty, sit still with the right ear uncovered and <strong>listen to the last of the water draining from the bowl for eleven breaths.</strong> This is the <em>shravana</em> half, and it is not optional. The ear is being given back its work: it is being asked to receive rather than to broadcast.</li>
+<li>Offer the water to a plant, a tree root, or clean ground outside — <strong>never</strong> down a drain inside the house, and <strong>never</strong> stored for the next day.</li>
+<li>Naivedya: a small quantity of <strong>white rice with milk</strong>, offered and then given to someone else or to a bird. Do not eat it yourself.</li>
+</ul>
+<p>On <strong>Saturdays</strong> inside the cycle, add a <strong>sesame-oil lamp to the south</strong> and one spoon of the water at the threshold, outside, facing south.</p>
+<h3>Day eight: the two waters — the north-south marriage</h3>
+<p>This is the part that most retellings of Jahnu leave out, and it is the most practical part.</p>
+<p><strong>Jahnu's wife is Kāverī</strong> — the southern river. A northern sage married to a southern water. The tradition preserves this precisely because it is a rite: <strong>two rivers from opposite ends of the land, joined in one vessel.</strong></p>
+<p>On the eighth morning, take the Ganga or northern water and add to it water from the river of <strong>your own region</strong> — Kāverī, Godavari, Krishna, Narmada, Tapti, Mahanadi, or, if you have none, water from the nearest flowing stream to your mother's natal village. Pour both into the copper vessel and let them stand together <strong>overnight</strong>, covered, outside under the sky.</p>
+<p>Use that mixed water for the pour on <strong>days nine, ten and eleven.</strong></p>
+<p>The doctrine is simple: <strong>the blockage is usually a partition</strong> — north against south, father's line against mother's line, the family you were born into against the family you married into, the place you earn in against the place you belong to. Jahnu's marriage is the model for joining them, and the water is the medium.</p>
+<h3>Day eleven: the release and the two gifts</h3>
+<p>On the last morning, do the pour as before, and then:</p>
+<ol>
+<li><strong>Pitru tarpana.</strong> With the remaining mixed water, offer <strong>three</strong> libations on the <strong>left side</strong>, facing <strong>south</strong>, with <strong>black sesame</strong> in the palm, naming your father, grandfather and great-grandfather (or the last three of the line you know). Ganga water is the classical medium for this, and Jahnu's entire intervention in the Bhagiratha story exists to make it possible — the ancestors could not be released until the river was released. Say the names. Spill nothing back into the house.</li>
+<li><strong>The vessel is given away.</strong> The copper vessel and the white cloth go to a <strong>young girl</strong> (a kanya, pre-menarche) or to someone whose work is to <strong>carry water</strong> — a sweeper, a water-carrier, a farmer's household. Hand it over in person, with the white cloth, with the rice. Do not keep the vessel. A vessel that has held a released river is not yours to store in a cupboard.</li>
+<li><strong>Close the count</strong> by stating the end of the eleven days aloud — the same end date you spoke on day one. The cycle is closed; do not restart it for the same channel within the same year.</li>
+</ol>
+<h2>Timing: when this rite is strongest</h2>
+<ul>
+<li><strong>A Shravana nakshatra day</strong> — the Moon in 10°–23°20′ Makara. This is the rite's own nakshatra, and beginning the eleven days inside it is the single best choice.</li>
+<li><strong>Mondays</strong>, for a general cycle — the Moon is the karaka of water, of the mind, and of the mother's line.</li>
+<li><strong>Jyeṣṭha Shukla Daśamī — Ganga Dussehra</strong>, the day the descent is commemorated. Beginning here puts the eleven days across the anniversary of the event the rite repeats.</li>
+<li><strong>Shravana Purnima</strong> (Raksha Bandhan), or <strong>any Purnima</strong>, when the water is said to be at its fullest.</li>
+<li><strong>Amavasya</strong> if the work is <strong>pitru</strong> work — the new moon belongs to the ancestors, and the pour is done at the <em>end</em> of the day rather than the beginning.</li>
+<li><strong>Never during a grahaṇa</strong> — a solar or lunar eclipse. Jahnu's act was a swallowing of water; an eclipse is a swallowing of light. Do not stack them. Skip the day and continue the count; do not restart.</li>
+</ul>
+<h2>When the blocker is Shani, when it is Rahu, when it is Ketu</h2>
+<p><strong>Shani.</strong> If the stoppage is structural — a pension, a court matter, a property title, a body that has stiffened with age — the flow is not being withheld, it is being <strong>measured</strong>. Move the whole cycle onto <strong>Saturdays</strong>. Add <strong>black sesame</strong> to the pour (seven grains, dropped in at the start, not the end). On day eleven give the white cloth to an <strong>elderly person</strong>, not to a child: the Saturn form of this rite is about <strong>respect paid to what is old</strong>, and Jahnu's own abdication — a king handing his kingdom to his son and walking away — is the Saturn signature of the story.</p>
+<p><strong>Rahu.</strong> If the stoppage is <strong>illegible</strong> — nobody can name why it stopped, the paperwork vanishes, the money is real on paper and absent in the account — add the <strong>metal mirror</strong>: on <strong>day eight</strong>, after the two waters are mixed, take the <strong>copper plate</strong> out at <strong>sunset</strong>, hold it so the last light falls across it, look at your own reflection for one minute, then set it <strong>face-down</strong> at the southern threshold overnight. Turn it up in the morning and use it to cover the vessel for the rest of the cycle. This is the oldest form of <em>grahaṇa-mokṣa</em>, the release of the eclipse, and it is done with <strong>metal, not glass</strong> — a mirror of glass shows you to yourself, a mirror of copper shows you what is passing over you.</p>
+<p><strong>Ketu.</strong> If the stoppage is in the <strong>ear itself</strong> — hearing loss, tinnitus, the sense of a blocked tube, or the spiritual version, which is <em>not being able to hear anything at all</em> — then the rite is done <strong>entirely in silence, with no mantra spoken aloud</strong> for the eleven days. The mantra is written on a slip of paper in <strong>white sandal paste</strong> and placed under the copper vessel, read only with the eyes. Ketu does not want sound. Ketu wants the door.</p>
+<h2>What not to do</h2>
+<ul>
+<li><strong>Do not perform this rite on behalf of someone else's will</strong>, to bind a person, to force a marriage, or to open a channel that belongs to another family's ancestors. The ear-door opens both ways, and the tradition is explicit that a <em>mokṣa</em> rite turned into a <em>bandhana</em> act returns to the doer with interest.</li>
+<li><strong>Do not store the poured water.</strong> It is offered, not saved. Water kept back from a release rite becomes, in the practical language of the tradition, exactly the thing the rite was for.</li>
+<li><strong>Do not break the count.</strong> If a day is missed, continue from where you stopped and extend the end date by the missed days. A new sankalpa for the same channel is not permitted in the same year.</li>
+<li><strong>Do not drink the water used at the ear.</strong> This is not <em>tīrtha</em> in the ordinary sense; it is water that has carried a release. It goes to a plant or to clean earth.</li>
+<li><strong>No alcohol, no non-vegetarian food, no cutting of hair or nails</strong> inside the eleven days. Jahnu's story is a story about a <strong>vessel</strong>; the vessel is the body, and it is not to be opened casually while it is holding something.</li>
+<li>If you are under treatment for <strong>ear disease, Meniere's, or sudden hearing loss</strong>, this rite sits <em>beside</em> the treatment, never instead of it. Jahnu released a river; he did not restore a perforated drum.</li>
+</ul>
+<h2>Signs the ear-door has opened</h2>
+<p>The tradition does not look for a miracle. It looks for <strong>the channel remembering its direction</strong>:</p>
+<ul>
+<li><strong>Water appears in a dream</strong> — a river, a tap left running, a well, rain on a roof. In Jahnu's symbolism this is the earliest sign, and it usually comes in the first three nights.</li>
+<li><strong>Something small drains.</strong> A sink that was slow, a wound that was not healing, a swelling in the legs or the ankles that goes down a little. The body's water is the first thing to obey, because it is the same element.</li>
+<li><strong>You begin to hear a person you had stopped hearing</strong> — a spouse, a parent, an estranged sibling. The ear that was opened is not only the ritual one.</li>
+<li><strong>A held file moves without new effort.</strong> Not resolved; <em>unblocked</em>. Jahnu's act did not end the drought by force; it let the river go where it was already going.</li>
+<li><strong>Tears at the pour.</strong> Common on day eight or eleven. In the tradition this is read as the ancestor half of the rite arriving, and it is not to be suppressed or explained away.</li>
+<li><strong>The name of an ancestor surfaces</strong> — a name you did not know, or had not said in years, coming up in conversation from someone else. That is the pitru side acknowledging the water.</li>
+<li><strong>Silence becomes comfortable.</strong> The last sign, and the surest. Shravana is the nakshatra of hearing; when sitting without sound stops feeling like deprivation and starts feeling like capacity, the ear has been given back its work.</li>
+</ul>
+<p>Jahnu never destroyed the Ganga and never dammed her. He took the whole flood into himself at the worst possible moment, held it while the gods argued, and then let it go through <strong>the narrowest door he had</strong> — and in doing so he turned a curse into a name that the river still carries.</p>
+<p><em>Jahnavi.</em> The daughter of the man who swallowed her.</p>
+<p>That is the whole of this remedy, and it is enough: the flood that has been sitting in your chest for years does not need to be drained by force. It needs <strong>one small, deliberate opening</strong> — and someone willing to listen at the door while it goes through.</p>
+
+<div class="references">
+<h2>Sources</h2>
+<p>No source URLs were returned by NotebookLM for this run.</p>
+</div>
+        </article>
+    </div>
+
+</body>
+</html>
